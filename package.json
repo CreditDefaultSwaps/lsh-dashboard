@@ -1,0 +1,32 @@
+{
+  "name": "local-service-harvester",
+  "version": "1.0.0",
+  "description": "Autonomous lead generation for local service businesses",
+  "main": "orchestrator.js",
+  "scripts": {
+    "run": "node orchestrator.js run",
+    "scrape": "node orchestrator.js scrape",
+    "process": "node orchestrator.js process",
+    "followups": "node orchestrator.js followups",
+    "report": "node orchestrator.js report",
+    "cron": "node orchestrator.js cron",
+    "classify": "node skills/intent-classifier.js",
+    "respond": "node skills/response-generator.js",
+    "test:whatsapp": "node skills/whatsapp-skill.js test",
+    "test:sms": "node skills/sms-skill.js test",
+    "test:email": "node skills/email-skill.js test",
+    "schema": "node apply-schema.js",
+    "dev": "node --watch orchestrator.js cron"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "@supabase/supabase-js": "^2.98.0",
+    "dotenv": "^17.3.1",
+    "node-fetch": "^3.3.2",
+    "playwright": "^1.58.2"
+  }
+}
